@@ -6,4 +6,4 @@
 
 ### Randall Samuel Méndez Loría 
 
-### Jonathan
+### Jonathan Gonzalez Sanchez
