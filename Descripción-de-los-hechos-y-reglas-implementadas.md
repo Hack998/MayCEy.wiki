@@ -16,4 +16,3 @@ La tabla de emergencias fue definida junto con su atención respectiva de la sig
 Por último, la tabla para las condiciones de vuelo posee la siguiente estructura: condicion(cond, valor), donde cond corresponde a la condición de vuelo, ya sea viento, velocidad, peso o distancia, mientras que el valor, como su nombre lo indica hace referencia al valor respectivo de cada condición.
 
 # Reglas
-
