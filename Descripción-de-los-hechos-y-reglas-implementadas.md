@@ -1,5 +1,5 @@
 # Hechos 
-### Los hechos en este proyecto fueron implementados como tablas, las cuales siguen un formato específico según la necesidad de su uso, estas se exponen una a una a continuación.
+Los hechos en este proyecto fueron implementados como tablas, las cuales siguen un formato específico según la necesidad de su uso, estas se exponen una a una a continuación.
 
 ## Tabla Aeronaves
 El formato escogido para el manejo de las aeronaves fue el siguiente: aeronave(tipo, naves). En este caso el tipo hace referencia a la clasficiación de la nave según su envergadura, ya sea pequeña, mediana o grande, mientras que naves corresponde a una lista que contiene todas las naves de la envergadura respectiva. Se escogió implementar la tabla de esta manera a causa del incremento en eficiencia que represantaba, ya que con este método se evitaba tener que definir una a una la aeronave con su respectivo tipo.
