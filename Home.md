@@ -1,8 +1,8 @@
 # Bienvenidos a MayCEy
 
-### MayCEy es el sistema experto para la gestión de la autopista de Ingeniería en Computadores. 
+### MayCEy es el sistema experto creado para la gestión del Aeropuerto de Ingeniería en Computadores del TEC a partir de progrmación lógica. 
 
-## Creadores:
+## Desarrolladores:
 
 ### David Pereira Jiménez 
 
