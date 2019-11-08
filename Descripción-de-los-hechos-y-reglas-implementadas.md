@@ -18,3 +18,18 @@ Por último, la tabla para las condiciones de vuelo posee la siguiente estructur
 # Reglas
 En cuanto reglas se estableció lo siguiente:
 
+## Miembro
+
+## TipoNave
+
+## Asignar Pista
+
+## LiberarPista
+
+## LiberarTodo
+
+## ObtHora
+
+## HoraActual
+
+## Validar Hora
