@@ -1,4 +1,5 @@
 ## Conclusiones
+Del presente proyecto se pueden obtener un par de conclusiones. En primer lugar, se encuentra una gran modularidad dentro del paradigma lógico debido a la independencia existente entre hechos y reglas, lo cual facilita en gran manera la manipulación del código sin riesgos de afectar significativamente el resto del programa. Además, se observa que es un lenguaje que ayuda a simplificar la expresión de los problemas, y a hacer su interpetación más precisa, esto gracias a la sencillez que posee para implementar las distintas estructuras. 
 
 ## Recomendaciones
-Entender como funciona backtracking.
+En cuanto a la utilización del lenguaje lógico, se recomienda realizar un estudio conciente sobre el funcionamiento del backtracking antes de iniciarse en este paradigma, ya que todo su funcionamiento esta basado en este algoritmo, por lo que una buena comprensión de él ayudara a resolver de forma más eficaz los problemas que se presenten en este lenguaje. Por otra parte, un repaso a los operadores lógicos y a la recursividad no estaría de más para aquel que desee aprender programación lógica, el primero es el fundamento de todo este paradigma y el segundo resulta de bastante utilidad en este tipo de programación.
