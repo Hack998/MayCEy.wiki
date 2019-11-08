@@ -1,2 +1,4 @@
 # Listas
-Para el proyecto en cuestión, como estructuras de datos, solamente se trabajó con listas.
+Para el proyecto en cuestión, como estructuras de datos, se trabajó únicamente con listas dada su accesible forma de manipular la información. Estas mismas fueron utilizadas en los hechos `aeronave(tipoNave, naves)` y `pista(numeroPista, largoPista, tiposNaves, direcciones, disponibilidad, horaAsig, placa)`, de forma más específica en los atributos `naves`, `tiposNaves` y `direcciones`. En el caso de `naves`, se almacenan todas las naves de la envergadura correspondiente al tipo dentro de la lista, mientras que en `tiposNaves` y `direcciones`, se guardan los tipos de naves que acepta la pista correspondiente y las direcciones permitidas, respectivamente. 
+
+Al utilizar estas estructuras con el fin mencionado se logró eficientizar el código de mejor manera, ya que evitó la definición innecesaria de una cantidad de hechos abrumadora.  
