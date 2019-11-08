@@ -19,8 +19,10 @@ Por último, la tabla para las condiciones de vuelo posee la siguiente estructur
 En cuanto reglas se estableció lo siguiente:
 
 ## Miembro
+Esta regla se encarga de verificar si un elemento dado se encuentra dentro de una lista, de igual manera, dada. La regla posee la estructura miembro(elemento, lista). Retorna un valor de true si lo encuentra y false en caso contrario.
 
 ## TipoNave
+
 
 ## Asignar Pista
 
