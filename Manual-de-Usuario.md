@@ -32,7 +32,7 @@ A partir de que se a elegido alguna de estas dos acciones las dos se van siguien
 Al responder todas las preguntas de manera satisfactoria se presentara la pista asignada y a la hora que tiene que llegar. Para terminar la sección se escribe `gracias.`(por ejemplo).
 
 ### Sección de emergencia
-En esta sección lo primero que se pregunta es la emergencia que posee, un ejemplo de respuesta seria `perdidaMotor.`.
+En esta sección lo primero que se pregunta es la emergencia que posee, un ejemplo de respuesta seria `"perdida de Motor".`.
 
 Después se seguirá con las preguntas habituales:
 * Matricula, posible respuesta `"Mi matricula es delta".`
@@ -44,4 +44,4 @@ Al igual que la sección de solicitud, se presentara la pista asignada y la hora
 ## Consideraciones Finales
 * Cada ves que se llama a `conectar.`, se liberan todas las pista, haciendo entender que a pasado el suficiente tiempo como para que los aviones hagan las acciones programadas.
 * Las pistas solo se asignan durante "5 minutos".
-* Para terminar la conexión con MayCEy se debe escribir `"cambio y fuera".`, al momento inicio de una nueva conversación.
+* Para terminar la conexión con MayCEy se debe escribir `"cambio".`, al momento inicio de una nueva conversación.
