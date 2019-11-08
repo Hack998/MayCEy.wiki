@@ -2,6 +2,7 @@
 * [Sistema Experto PROLOG](https://www.monografias.com/trabajos99/sistema-experto-prolog/sistema-experto-prolog.shtml)
 * [Grammar Rules in Prolog](https://www.eecs.yorku.ca/course_archive/2005-06/S/3401/notes/grammars.pdf)
 * [Using Definite Clause Grammars in SWI-Prolog](http://www.pathwayslms.com/swipltuts/dcg/)
+* [how to read a file in prolog?](https://stackoverflow.com/questions/37573618/how-to-read-a-file-in-prolog)
 * [Arithmetic in Prolog](http://cs.union.edu/~striegnk/learn-prolog-now/html/node39.html)
 * [Reference manual](https://www.swi-prolog.org/pldoc/doc_for?object=manual)
 * [Programming in Prolog: Using the ISO Standard](https://books.google.co.cr/books?id=VuWpCAAAQBAJ&pg=PA150&lpg=PA150&dq=get+last+digit+of+number+prolog&source=bl&ots=cKzEAocsUb&sig=ACfU3U2xeAVnQ-fTwgtkvG29x2oee6FpiQ&hl=es-419&sa=X&ved=2ahUKEwjSyvCC3NjlAhUCwFkKHTnhBfQQ6AEwBHoECAcQAQ#v=onepage&q&f=false)
