@@ -1,1 +1,1 @@
-Flujo
+![](https://github.com/Hack998/MayCEy/blob/master/recursosWiki/DiagramaDeFlujoMayCEy.png)
