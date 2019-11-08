@@ -1,6 +1,6 @@
 # Bienvenidos a MayCEy
 
-### MayCEy es el sistema experto creado para la gestión del Aeropuerto de Ingeniería en Computadores del TEC a partir de progrmación lógica. 
+### MayCEy es el sistema experto creado para la gestión del Aeropuerto de Ingeniería en Computadores del TEC a partir de programación lógica. 
 
 ## Desarrolladores:
 
